@@ -1,0 +1,47 @@
+.shop-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+  background: radial-gradient(circle at top left, #ede9fe 0%, #f7f3ff 45%, #ffffff 100%);
+}
+
+.shop-hero {
+  display: grid;
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.shop-hero h2 {
+  margin: 0;
+  font-size: clamp(2.3rem, 4vw, 3.3rem);
+  color: #111827;
+}
+
+.shop-hero p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.85;
+  max-width: 720px;
+}
+
+.shop-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.shop-buttons a button {
+  border: none;
+  border-radius: 999px;
+  padding: 16px 28px;
+  background: linear-gradient(135deg, #a78bfa 0%, #f472b6 100%);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.shop-buttons a button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
